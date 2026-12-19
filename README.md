@@ -1,4 +1,4 @@
-# AV Home Decor – Smart Sales Assistant
+# AV Home Decor –AI-Driven Inventory & Sales Intelligence Platform
 
 ## How to run (every time)
 1. Open the folder that contains `app.py` in VS Code (File -> Open Folder).
